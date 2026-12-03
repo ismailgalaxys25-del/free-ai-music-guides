@@ -19,7 +19,7 @@ Butiran sebenar (nama, tempat, peristiwa) menjadikan lagu lebih hidup. Prompt bo
 
 Inilah kesilapan paling biasa. Di halaman [cipta lagu](https://www.songupai.com/create), buka **Customize & Advanced** dan pilih **Malay** pada **Language**. Kalau anda bermula dari halaman [AI buat lagu](https://www.songupai.com/ms), butang di situ sudah pun memilih bahasa Melayu.
 
-Malay dan Indonesian ialah dua pilihan berasingan, jadi perkataan seperti "kereta" dan "mobil" atau "percuma" dan "gratis" kekal mengikut bahasa yang anda pilih. SongUp AI menyanyi dalam 76 bahasa, jadi lagu campur Melayu dan Inggeris juga boleh.
+Malay dan Indonesian ialah dua pilihan bahasa yang berasingan, jadi pastikan anda memilih Malay. SongUp AI menyanyi dalam 76 bahasa, jadi lagu campur Melayu dan Inggeris juga boleh.
 
 ## 3. Guna lirik sendiri
 

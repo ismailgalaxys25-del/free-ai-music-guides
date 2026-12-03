@@ -4,7 +4,7 @@ title: "How to blend two songs together online: the stem-swap method"
 description: "Blend two songs together online for free by splitting both into stems and taking vocals from one and drums or music from the other. Step by step, with tips on key and tempo."
 ---
 
-There are two ways to blend two songs. The old way is a crossfade: song A fades out while song B fades in. The newer way is a **stem swap**: split both songs into parts (vocals, drums, bass, the rest) and build a new track from pieces of each. The second one is what people usually mean when they search "blend two songs together with AI", and it is what this guide covers.
+There are two ways to blend two songs. The old way is a crossfade: song A fades out while song B fades in. The newer way is a **stem swap**: split both songs into parts (vocals, drums, bass, guitar, piano and the rest) and build a new track from pieces of each. The second one is what people usually mean when they search "blend two songs together with AI", and it is what this guide covers.
 
 I build SongUp AI, and the example tool here is our free [AI Blend](https://www.songupai.com/tools/ai-blend). The same ideas apply in any stem-based tool.
 
@@ -18,7 +18,7 @@ The tool will split anything, but the result only sounds good if the songs are c
 
 ## Step 2: upload both and let the AI split them
 
-Drop in two files (MP3, WAV or M4A). AI Blend separates both songs into stems with a browser-based AI engine.
+Sign in with a free account and drop in two files (MP3, WAV or M4A). AI Blend separates both songs into stems: vocals, drums, bass, guitar, piano and "other".
 
 ## Step 3: pick the stems
 

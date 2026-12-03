@@ -1,0 +1,17 @@
+---
+layout: home
+title: Free AI Music Guides
+---
+
+Short, practical guides to making songs with AI and working with audio in the browser. I build [SongUp AI](https://www.songupai.com/), so most guides use its free tools as the example, and each guide says so.
+
+## Guides
+
+- [AI lyric generator: from one sentence to a song you can sing](./ai-lyrics-generator-guide.html) (English)
+- [How to blend two songs together online: the stem-swap method](./blend-two-songs-together.html) (English)
+- [แต่งเพลง AI ภาษาไทย: เริ่มยังไงให้ได้เพลงที่ร้องเป็นภาษาไทยจริง](./th/taeng-pleng-ai-phasa-thai.html) (ภาษาไทย)
+- [Cipta lagu guna AI percuma: panduan untuk lagu bahasa Melayu](./ms/cipta-lagu-guna-ai.html) (Bahasa Melayu)
+- [יצירת שיר בבינה מלאכותית בעברית: מדריך קצר](./he/yetzirat-shir-ai.html) (עברית)
+- [Liedje maken met eigen tekst: zo krijg je een Nederlandstalig nummer met AI](./nl/liedje-maken-met-eigen-tekst.html) (Nederlands)
+
+*Disclosure: I build SongUp AI.*

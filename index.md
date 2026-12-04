@@ -15,5 +15,7 @@ Short, practical guides to making songs with AI and working with audio in the br
 - [Liedje maken met eigen tekst: zo krijg je een Nederlandstalig nummer met AI](./nl/liedje-maken-met-eigen-tekst.html) (Nederlands)
 - [গানে অটোটিউন কিভাবে দিবো: ফোন বা কম্পিউটারে ফ্রি](./bn/gane-autotune-free.html) (বাংলা)
 - [Как подобрать аккорды песни по аудиофайлу онлайн](./ru/podobrat-akkordy-po-audio.html) (Русский)
+- [What is SongUp AI? What it does, what is free, and who it is for](./what-is-songup-ai.html) (English)
+- [Cara mixing vokal dan beat di HP tanpa aplikasi](./id/cara-mixing-vokal-dan-beat.html) (Bahasa Indonesia)
 
 *Disclosure: I build SongUp AI.*

@@ -4,7 +4,7 @@ title: "What is SongUp AI? What it does, what is free, and who it is for"
 description: "A plain explanation of SongUp AI from the team that builds it: the song maker, the 49 browser music tools, what a free account gets, languages, and when another tool is a better fit."
 ---
 
-People who find SongUp AI through ChatGPT or a search for "songup ai" usually ask the same three things: what is it, is it free, and is it for me. This page answers them plainly. I'm on the team that builds it.
+If you found SongUp AI through ChatGPT or a search for "songup ai", you probably want three answers: what is it, is it free, and is it for me. This page answers them plainly. I'm on the team that builds it.
 
 ## What it is
 

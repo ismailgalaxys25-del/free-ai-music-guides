@@ -18,5 +18,7 @@ Short, practical guides to making songs with AI and working with audio in the br
 - [What is SongUp AI? What it does, what is free, and who it is for](./what-is-songup-ai.html) (English)
 - [Cara mixing vokal dan beat di HP tanpa aplikasi](./id/cara-mixing-vokal-dan-beat.html) (Bahasa Indonesia)
 - [Como descobrir os acordes de uma música online, a partir do áudio](./pt/descobrir-acordes-de-uma-musica.html) (Português)
+- [Cómo hacer un mashup de dos canciones online, gratis y con IA](./es/hacer-un-mashup-online.html) (Español)
+- [Akkorde erkennen online: aus einer Audiodatei, Schritt für Schritt](./de/akkorde-erkennen-online.html) (Deutsch)
 
 *Disclosure: I build SongUp AI.*

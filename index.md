@@ -13,5 +13,7 @@ Short, practical guides to making songs with AI and working with audio in the br
 - [Cipta lagu guna AI percuma: panduan untuk lagu bahasa Melayu](./ms/cipta-lagu-guna-ai.html) (Bahasa Melayu)
 - [יצירת שיר בבינה מלאכותית בעברית: מדריך קצר](./he/yetzirat-shir-ai.html) (עברית)
 - [Liedje maken met eigen tekst: zo krijg je een Nederlandstalig nummer met AI](./nl/liedje-maken-met-eigen-tekst.html) (Nederlands)
+- [গানে অটোটিউন কিভাবে দিবো: ফোন বা কম্পিউটারে ফ্রি](./bn/gane-autotune-free.html) (বাংলা)
+- [Как подобрать аккорды песни по аудиофайлу онлайн](./ru/podobrat-akkordy-po-audio.html) (Русский)
 
 *Disclosure: I build SongUp AI.*

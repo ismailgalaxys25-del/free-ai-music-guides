@@ -23,5 +23,6 @@ Short, practical guides to making songs with AI and working with audio in the br
 - [How to reverse a song online: play any track backwards in a few seconds](./reverse-a-song-online.html) (English)
 - [How to speed up a song online, with or without changing the pitch](./speed-up-a-song-online.html) (English)
 - [ChatGPT music generator: what ChatGPT can do with songs, and how to get real audio](./chatgpt-music-generator.html) (English)
+- [AI作曲サイトの選び方：歌詞から日本語で歌う曲を作るコツ](./ja/ai-sakkyoku-site.html) (日本語)
 
 *Disclosure: I build SongUp AI.*

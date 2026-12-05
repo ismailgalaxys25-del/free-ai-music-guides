@@ -20,5 +20,8 @@ Short, practical guides to making songs with AI and working with audio in the br
 - [Como descobrir os acordes de uma música online, a partir do áudio](./pt/descobrir-acordes-de-uma-musica.html) (Português)
 - [Cómo hacer un mashup de dos canciones online, gratis y con IA](./es/hacer-un-mashup-online.html) (Español)
 - [Akkorde erkennen online: aus einer Audiodatei, Schritt für Schritt](./de/akkorde-erkennen-online.html) (Deutsch)
+- [How to reverse a song online: play any track backwards in a few seconds](./reverse-a-song-online.html) (English)
+- [How to speed up a song online, with or without changing the pitch](./speed-up-a-song-online.html) (English)
+- [ChatGPT music generator: what ChatGPT can do with songs, and how to get real audio](./chatgpt-music-generator.html) (English)
 
 *Disclosure: I build SongUp AI.*
